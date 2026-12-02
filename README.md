@@ -38,3 +38,8 @@ advent_of_code_solutions/
 To add a day, create `year_YYYY/dayNN.py` with functions decorated with `solve(YYYY, N, part)` or
 `submit(YYYY, N, part)`. It is picked up automatically as `YYYY-N-part`. To add a year, create a `year_YYYY` package
 with an empty `__init__.py`. Use `solve` to only print an answer and `submit` to send it to the server.
+
+## License
+
+Code in this repository is licensed under the [MIT License](LICENSE). Advent of Code puzzle text and inputs belong to
+Advent of Code and are not included in this repository.
