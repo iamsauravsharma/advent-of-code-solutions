@@ -1,5 +1,6 @@
-from advent_of_code_py import submit
 from collections import Counter
+
+from advent_of_code_py import submit
 
 
 def count(data: str) -> Counter:

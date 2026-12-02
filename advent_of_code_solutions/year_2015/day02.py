@@ -1,8 +1,10 @@
 from advent_of_code_py import submit
 
+
 def length_width_height(dimension: str) -> tuple[int, int, int]:
     length, width, height = dimension.split("x")
     return int(length), int(width), int(height)
+
 
 @submit(2015, 2, 1)
 def part_1(data: str) -> int:
@@ -19,6 +21,10 @@ def part_2(data: str) -> int:
     total_ribbon = 0
     for dimension in data.splitlines():
         length, width, height = length_width_height(dimension)
-        perm_1, perm_2, perm_3 = 2*(length + width), 2*(length + height), 2*(width + height)
+        perm_1, perm_2, perm_3 = (
+            2 * (length + width),
+            2 * (length + height),
+            2 * (width + height),
+        )
         total_ribbon += length * width * height + min(perm_1, perm_2, perm_3)
     return total_ribbon

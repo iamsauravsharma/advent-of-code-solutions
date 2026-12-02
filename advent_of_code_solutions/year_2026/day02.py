@@ -1,5 +1,4 @@
-from advent_of_code_py import submit, solve
-from collections import Counter
+from advent_of_code_py import submit
 
 POS = {
     "r": 1,
