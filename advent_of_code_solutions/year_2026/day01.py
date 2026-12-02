@@ -1,11 +1,13 @@
 from advent_of_code_py import submit
 from collections import Counter
 
+
 def count(data: str) -> Counter:
     counter = Counter()
     for val in data.splitlines():
         counter[val] += 1
     return counter
+
 
 @submit(2026, 1, 1)
 def part_1(data: str) -> int:

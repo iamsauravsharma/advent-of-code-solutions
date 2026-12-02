@@ -10,6 +10,7 @@ POS = {
     "v": 6,
 }
 
+
 def count_distance(data: str) -> int:
     current_waypoint = "r"
     distance = 0
@@ -25,9 +26,11 @@ def count_distance(data: str) -> int:
         current_waypoint = instruct
     return distance
 
+
 @submit(2026, 2, 1)
 def part_1(data: str) -> int:
     return count_distance(data)
+
 
 @submit(2026, 2, 2)
 def part_2(data: str) -> int:
